@@ -12,15 +12,18 @@ Here, `ghc-mod` is an object with following methods:
     * `arange` is actual range for expression, whose type is returned (smallest range including original `range` passed to function)
     * `type` actual type
 * `info(source,symbol,callback)` runs ghc-modi info query
-  * `source` is haskell source you want to query type for (actual text)
+  * `source` is haskell source you want to query info for (actual text)
   * `symbol` is a string containing symbol name you want info for
-  * `callback(info)` is a callback function
+  * `callback(info,path)` is a callback function
     * `info` contains (possibly multiline) string with info for symbol
+    * `path` contains path to temp. file. One would need to replace this with actual file path in message (since 0.4.3)
 * `check(source,callback)` runs ghc-modi check query
-  * `source` is haskell source you want to query type for (actual text)
-  * `callback(point,message)` is called for every message ghc-modi produces
+  * `source` is haskell source you want to run check on (actual text)
+  * `callback(point,message,file,path)` is called for every message ghc-modi produces
     * `point` is atom buffer `Point` object message relates to
     * `message` is actual message string (possibly multiline)
+    * `file` is file this message relates to (since v0.4.3)
+    * `path` is temp. file path. (since v0.4.3)
 * `list(callback)` runs ghc-mod list
   * `callback(lines)` is a callback function
     * `lines` contains array of available module names
