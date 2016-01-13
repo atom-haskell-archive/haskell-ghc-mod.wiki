@@ -1,9 +1,5 @@
 Stack support is limited. This page contains some tricks that can help to coerce ghc-mod into cooperation.
 
-# Install `cabal-install`
-
-While ghc-mod supports stack (with some fine-print caveats), it still needs cabal-install to be in your PATH. Make sure you installed it and Atom is able to find it (via 'Additional Path Directories' or otherwise)
-
 # Run Atom with `stack exec atom`
 
 ***Should not be required with haskell-ghc-mod 1.6.0 and up. Please create issue if it doesn't work***
