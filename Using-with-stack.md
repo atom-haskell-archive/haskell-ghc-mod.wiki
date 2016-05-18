@@ -4,6 +4,8 @@ Stack support is limited. This page contains some tricks that can help to coerce
 
 ***Should not be required with haskell-ghc-mod 1.6.0 and up. Please create issue if it doesn't work***
 
+***This can lead to ghc-mod complaining about GHC_PACKAGE_PATH, so avoid this workaround if at all possible***
+
 Stack manages multiple ghc installations using environment hacking. So, in order to bring this environment into scope when using Atom, the most straightforward way is to run Atom with `stack exec atom` from project directory.
 Under Windows it will be something like:
 > stack exec "%USERPROFILE%\AppData\Local\atom\app-1.7.3\atom.exe"
